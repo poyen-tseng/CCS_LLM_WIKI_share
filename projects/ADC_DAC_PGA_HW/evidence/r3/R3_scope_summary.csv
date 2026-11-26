@@ -1,0 +1,6 @@
+Keithley_set_V,Keithley_readback_V,expected_duty_pct,scope_duty_pct,scope_width,CH4_RC_OUT_Vavg_V,cursor_dt,criterion_spec8.1,result,screenshot
+0.000,-0.00025,0,n/a (CH3 Vavg 2.39 mV; spikes),+Width 30.0 ns (spike),0.0287,29.8 ns (spike),0 V pure low no spikes,FAIL,R3_duty_0pct.png; R3_duty_0pct_spike.png
+0.825,0.8246105,24.99,24.801,+Width 2.480 us,0.8246,2.475 us,|err|<=1.5 pp,PASS (-0.19 pp),R3_duty_25pct.png
+1.650,1.649857,50.0,49.251,+Width 4.920 us,1.5882,4.925 us,|err|<=1.5 pp,PASS (-0.75 pp),R3_duty_50pct.png
+2.475,2.474724,75.0,73.702,+Width 7.3695 us,2.3937,7.350 us,|err|<=1.5 pp,PASS (-1.30 pp),R3_duty_75pct.png
+3.300,3.299654,100,97.906,-Width 209.5 ns (notch; zoom 210.0 ns),3.1924,200 ns (zoom 210 ns),3.3 V pure high no notch,FAIL,R3_duty_100pct.png; R3_duty_100pct_notch.png

@@ -1,0 +1,6 @@
+sample,phase,hwPart,isrCount,tempAvgWindows,tempRaw,tempRawAvg_4096,tempC_ext_fw,tempC_int_fw,tempC_ext_float_offline,tempC_int_float_offline
+1,room_steady,5,1208179,294,1504,1502,30,29,30.629,29.782
+2,room_steady,5,2095250,511,1506,1502,30,29,30.629,29.782
+3,room_steady,5,3084773,753,1500,1502,30,29,30.629,29.782
+4,room_steady,5,4048724,988,1502,1502,30,29,30.629,29.782
+5,room_steady,5,4844231,1182,1503,1502,30,29,30.629,29.782

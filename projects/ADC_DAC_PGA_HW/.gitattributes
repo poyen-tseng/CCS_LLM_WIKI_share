@@ -1,0 +1,5 @@
+# Preserve published source and waveform bytes for the SHA-256 manifest.
+firmware/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+firmware/**/f28004x_defaultisr.c whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
+evidence/** -text whitespace=cr-at-eol
+*.png binary

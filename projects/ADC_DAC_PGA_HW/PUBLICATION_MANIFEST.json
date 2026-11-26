@@ -1,0 +1,533 @@
+{
+  "description": "SHA-256 hashes of exported firmware and evidence. Paths are relative to this project. Matching hashes indicate a byte-for-byte copy.",
+  "files": [
+    {
+      "path": "evidence/r1-r2/R12_ext_ccs.csv",
+      "bytes": 2344,
+      "sha256": "b31ef63e636825194be955e75469be067231b036c9250a2281294ab4f33c5334",
+      "source_sha256": "cdc895508a36972102e5d6ef2d70e6fcb9fbe07104a89ca2c0464ad5f3361070"
+    },
+    {
+      "path": "evidence/r1-r2/R12_ext_isr_input.csv",
+      "bytes": 36574,
+      "sha256": "86d4346ae8b233017fd11085a16971d940dde0ac5959c02228264af749afff92",
+      "source_sha256": "481880d0efbb0fc4cf55d99ca46835172a80d966ef553b7ea158f5fb73910224"
+    },
+    {
+      "path": "evidence/r1-r2/R12_ext_isr_input.png",
+      "bytes": 82346,
+      "sha256": "3a7a7293c376ca26ca89de2e7b7d9fac215371d5d7f5f4e09d4e43edcaaf1738",
+      "source_sha256": "3a7a7293c376ca26ca89de2e7b7d9fac215371d5d7f5f4e09d4e43edcaaf1738"
+    },
+    {
+      "path": "evidence/r1-r2/R12_int_ccs.csv",
+      "bytes": 2281,
+      "sha256": "6a22baa47f9d6d911d147fbdc5a0ae35b0f2fbccd710715c5dc9bc3cd5eed8fe",
+      "source_sha256": "bf12726ab1b63b82a60d98b24cfe15a06183ddc27b77376fd2a9a901d61ced25"
+    },
+    {
+      "path": "evidence/r1-r2/R12_int_isr_input.csv",
+      "bytes": 36204,
+      "sha256": "aaf02ff813d580388cea6590c27ff508e435209562a577b4efd3da4bea37941b",
+      "source_sha256": "062d2847ff2121d4121f80f27619038ab5425ed785ccdb8ff2da39368a5bc208"
+    },
+    {
+      "path": "evidence/r1-r2/R12_int_isr_input.png",
+      "bytes": 81564,
+      "sha256": "ddc62f3bd43a66b28fcf57d72aeae2b3a99daf1d069e6793847ea7a876fb3cf9",
+      "source_sha256": "ddc62f3bd43a66b28fcf57d72aeae2b3a99daf1d069e6793847ea7a876fb3cf9"
+    },
+    {
+      "path": "evidence/r3/R3_adc_noise_0V.csv",
+      "bytes": 743,
+      "sha256": "96003fefa3aef437a9d2d0875ec5fb28e723a8c5b1d994b0e645101a0d0f9c5c",
+      "source_sha256": "0886975eb7efd8cab1249d35e6107fcb494d43f770fc799799686275862b2448"
+    },
+    {
+      "path": "evidence/r3/R3_adc_noise_3V3.csv",
+      "bytes": 600,
+      "sha256": "7fdde16938e992c74c31aca447b26cec26b50ba33267a88a54b8987bc9593004",
+      "source_sha256": "490bcab4ea5d7c9870c903a568a4a783b7029285d2a7086f25ffdd85df01ca5a"
+    },
+    {
+      "path": "evidence/r3/R3_adc_noise_3V3_live500.csv",
+      "bytes": 4408,
+      "sha256": "49fef2ec36adf84c42e72d727d53093a1158b69aef31add310a59f588dbe3be0",
+      "source_sha256": "7eb6e5875c509450920923311ca1e6066d5183fafa515423a8738abea7f2141f"
+    },
+    {
+      "path": "evidence/r3/R3_duty_0pct.csv",
+      "bytes": 42517,
+      "sha256": "ede5bf1a6e0619452e053bff8c4899109a82e7329d6a468656e3a1a8e359fb60",
+      "source_sha256": "16d904dc93f69f275cb867b671c1a8945a0b3f9be3227508e8ccf625d99e2889"
+    },
+    {
+      "path": "evidence/r3/R3_duty_0pct.png",
+      "bytes": 77117,
+      "sha256": "278e4c061fed3da076ecce6999c5167cbdfd2c658a41ed5c028a1a0334ebaf07",
+      "source_sha256": "278e4c061fed3da076ecce6999c5167cbdfd2c658a41ed5c028a1a0334ebaf07"
+    },
+    {
+      "path": "evidence/r3/R3_duty_0pct_spike.csv",
+      "bytes": 42259,
+      "sha256": "d8bcf3fddd38d77ccf7cb5422b64b4071a8937cdddeced02b8a1ba6765e03568",
+      "source_sha256": "905ce41394fa2627c1f7e5e738023115866caddd8a7ba25a9cdb549d5442eb44"
+    },
+    {
+      "path": "evidence/r3/R3_duty_0pct_spike.png",
+      "bytes": 73903,
+      "sha256": "07d9c02d70fe5e2de1e8470987fe7d534d257183af9c66415bbbbb9f63719f1e",
+      "source_sha256": "07d9c02d70fe5e2de1e8470987fe7d534d257183af9c66415bbbbb9f63719f1e"
+    },
+    {
+      "path": "evidence/r3/R3_duty_100pct.csv",
+      "bytes": 42536,
+      "sha256": "c248c7757d941108e8d3ab992c99967576f944e10c02e97d29aa30d3d4f25a13",
+      "source_sha256": "6f424636196eb8cff3db354ae1e7c57a9f2614eef4bdf4fbeb9323e0288edef7"
+    },
+    {
+      "path": "evidence/r3/R3_duty_100pct.png",
+      "bytes": 86997,
+      "sha256": "af322475f20f164aeec9e458cd209074abd7de5cfefbba9fc12274409d9eae3e",
+      "source_sha256": "af322475f20f164aeec9e458cd209074abd7de5cfefbba9fc12274409d9eae3e"
+    },
+    {
+      "path": "evidence/r3/R3_duty_100pct_notch.csv",
+      "bytes": 42042,
+      "sha256": "bd93242fbcceaee5852dca1a8c2954e2a327b36ef7f72643aa46ecb6439a67b0",
+      "source_sha256": "e81975607f2b9f701c213f617b94b44bd1fe4cdb4898f9bfb0fda6b3773aab9c"
+    },
+    {
+      "path": "evidence/r3/R3_duty_100pct_notch.png",
+      "bytes": 74410,
+      "sha256": "46124d7986810aa33e310aa1d1fdc7d67cea58e31288f4b413c36066784cf265",
+      "source_sha256": "46124d7986810aa33e310aa1d1fdc7d67cea58e31288f4b413c36066784cf265"
+    },
+    {
+      "path": "evidence/r3/R3_duty_25pct.csv",
+      "bytes": 42718,
+      "sha256": "5d1acbb660e347899ae321238e1bcff6ccacaceb16fded75ac390782d0a83b62",
+      "source_sha256": "24c3ce80e934011bda6633e0aaf566b5e060d6539d24ef0336b7b8c35efb9014"
+    },
+    {
+      "path": "evidence/r3/R3_duty_25pct.png",
+      "bytes": 87012,
+      "sha256": "d760261bf3860716f6e565ce3bc07bb05a65b3793b0931a9f6954cd57cb571b0",
+      "source_sha256": "d760261bf3860716f6e565ce3bc07bb05a65b3793b0931a9f6954cd57cb571b0"
+    },
+    {
+      "path": "evidence/r3/R3_duty_50pct.csv",
+      "bytes": 42640,
+      "sha256": "02418f08b978e3ae696ebb17432f5c3748ddc063fb0a9b9e9cbfc094a2631b85",
+      "source_sha256": "c5e59f59acc1cb109d6d5cb2a166bd0b42532a80e5c6de3b64feb1f8104d3da1"
+    },
+    {
+      "path": "evidence/r3/R3_duty_50pct.png",
+      "bytes": 86482,
+      "sha256": "cdab15b074f1edf47744ab00867c9ead655dcc04c1843ddb75abcbd1798e16fd",
+      "source_sha256": "cdab15b074f1edf47744ab00867c9ead655dcc04c1843ddb75abcbd1798e16fd"
+    },
+    {
+      "path": "evidence/r3/R3_duty_75pct.csv",
+      "bytes": 42467,
+      "sha256": "c9abb78dee860c1e8e9cbb860c586903bdec5be36fa7ff42dc40bca687f9df1d",
+      "source_sha256": "ae3d5a95d283e3c218a8a7732f4e8d694be371ec2006dc6eb9485128ac8e4f2e"
+    },
+    {
+      "path": "evidence/r3/R3_duty_75pct.png",
+      "bytes": 84559,
+      "sha256": "ac7993d37df54607c25067fef0a5ef29ec9c87f7bb1d4a6c9e64fccd6a879458",
+      "source_sha256": "ac7993d37df54607c25067fef0a5ef29ec9c87f7bb1d4a6c9e64fccd6a879458"
+    },
+    {
+      "path": "evidence/r3/R3_duty_ccs_samples.csv",
+      "bytes": 8024,
+      "sha256": "52a9b76beeef9eaee09e98151a7369bd5c388e2d9b2a83eed265173669ea519a",
+      "source_sha256": "afcfab67a86b128c707b39586f044cce94d123ddb559d5606abd59879d8adb46"
+    },
+    {
+      "path": "evidence/r3/R3_duty_regression.csv",
+      "bytes": 206,
+      "sha256": "610c47b23d493e18465b319fcc4657b4687ca1c70a705154ce7cbd6bc931c073",
+      "source_sha256": "0d4a663f8799b921886a869193016bfb256ddbac8ef01ac6e9c950da6a704bd0"
+    },
+    {
+      "path": "evidence/r3/R3_duty_summary.csv",
+      "bytes": 825,
+      "sha256": "f82ec4654b9b90a1ee26694d30c6c671555c62928bccbd5288d40edba541249b",
+      "source_sha256": "f76de483bfd61f5efa0b307dcd9bbd67a067e5e12e244312e7cf8fa8e2ec4ef7"
+    },
+    {
+      "path": "evidence/r3/R3_scope_summary.csv",
+      "bytes": 799,
+      "sha256": "4e67384f59774264591a7147d116bb00c78c32f455419f0746b4b4b2f732cd89",
+      "source_sha256": "836550d792dc234c67315ab25eb8274a377be2884d415ba07c364fb45b085e12"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_amp.csv",
+      "bytes": 45533,
+      "sha256": "a0c9292c3d5fb99fd00e85a8894a1be85960b4c857df24835e023a282cb38acb",
+      "source_sha256": "c9c40edb33d98d4608b9aa201cbb4120d0cb3952020b103a88f97c5443271d7a"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_amp.png",
+      "bytes": 95154,
+      "sha256": "914e5ad9fb1545090fb3b71b0d47c957c997de42b252a55d206d1d87f8f4d30a",
+      "source_sha256": "914e5ad9fb1545090fb3b71b0d47c957c997de42b252a55d206d1d87f8f4d30a"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_overview.csv",
+      "bytes": 53750,
+      "sha256": "db12b4c78cd7335690593d28fc3fed3dff1eadffe42ec398fee0e433fb37e354",
+      "source_sha256": "587a022cbdd7c659671d0e745bd9e4b7d415243cf7df7de00087656d90498db7"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_overview.png",
+      "bytes": 107384,
+      "sha256": "372d917578b95fe466310e1080370feb4cbefc25817347b8f2afab64af0c02e2",
+      "source_sha256": "372d917578b95fe466310e1080370feb4cbefc25817347b8f2afab64af0c02e2"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_ripple.csv",
+      "bytes": 51448,
+      "sha256": "2f3251be22be404d13b47559928703453f0a5f866012df94022b17ba25050b3d",
+      "source_sha256": "787c2029c77106f1018a70fa8fd2264a02a9eafc66bb7c9aab7d6afa5d5614dc"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_ripple.png",
+      "bytes": 92276,
+      "sha256": "03c8934ddb4c0c236529dc6ea6d0bf10de48f9d535614b1ca8f974a1da44ffca",
+      "source_sha256": "03c8934ddb4c0c236529dc6ea6d0bf10de48f9d535614b1ca8f974a1da44ffca"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_zoom.csv",
+      "bytes": 52027,
+      "sha256": "639cb2592476c14555eab785ed5b2f9a28f03c081329483ba3699cb06273448a",
+      "source_sha256": "4ba086b1534f53dd1c445ff3665bf7bfae86ffe965a76dd388df6b88b22e835c"
+    },
+    {
+      "path": "evidence/r4/R4_ac_1kHz_zoom.png",
+      "bytes": 84360,
+      "sha256": "d30594932ba4ecc4060c9b39f55cf3b8b577ae749c584fd4bdc5c5f2b4ebb5d6",
+      "source_sha256": "d30594932ba4ecc4060c9b39f55cf3b8b577ae749c584fd4bdc5c5f2b4ebb5d6"
+    },
+    {
+      "path": "evidence/r4/R4_ac_ccs.csv",
+      "bytes": 1616,
+      "sha256": "fa80384943c4033efa46f3cd4476ad008534b3235ce751a5c56d5071ad8ad5b9",
+      "source_sha256": "a9beefc914f8ac944c2c8b9ba6e45d735fa45508e9394fb7ec5a4523e336a8a6"
+    },
+    {
+      "path": "evidence/r4/R4_dc_0V.csv",
+      "bytes": 55878,
+      "sha256": "31beda26e1a7ac9451194ac7eec69d134589679191ec1672e8e08d17d314b177",
+      "source_sha256": "8ea11ceba8bf7869da4b7301547099c911e92d430c1abb5cbf17d6b95ff52a9f"
+    },
+    {
+      "path": "evidence/r4/R4_dc_0V.png",
+      "bytes": 72822,
+      "sha256": "e63c98275775b480381ecf964725e9567eae3fb6d98ab83fe29ea2a0274db33b",
+      "source_sha256": "e63c98275775b480381ecf964725e9567eae3fb6d98ab83fe29ea2a0274db33b"
+    },
+    {
+      "path": "evidence/r4/R4_dc_ccs.csv",
+      "bytes": 5043,
+      "sha256": "65fab167fea99c2818d567b22f0bc9de7ccef8eb605df311b886d5d796902a60",
+      "source_sha256": "326f52d315e26d84e885cc4a97f3e6e6f3381574fdd45ad0a9a95de0fa7cf321"
+    },
+    {
+      "path": "evidence/r4/R4_dc_neg0p5V.csv",
+      "bytes": 57679,
+      "sha256": "aa2456461ec7212d358a644622decf8f2b82f5d74a59f86ae5b76a49e2e828db",
+      "source_sha256": "c24c39b0b4abcb386be166ee9d0c7172f226dc910039ada92ff6f6f4d88f2974"
+    },
+    {
+      "path": "evidence/r4/R4_dc_neg0p5V.png",
+      "bytes": 75951,
+      "sha256": "11fe25015320adeb50de0881cd77a4ceccd78116d91ec000f0e88d0867c21445",
+      "source_sha256": "11fe25015320adeb50de0881cd77a4ceccd78116d91ec000f0e88d0867c21445"
+    },
+    {
+      "path": "evidence/r4/R4_dc_pos0p5V.csv",
+      "bytes": 50310,
+      "sha256": "4c988534dbbe3a2166face409dce0768e9ea1cb514e75e95511745e73091ab32",
+      "source_sha256": "5f91e06557257afbf7f3bcff8a07330f9fc5ae0c66e55f4b7d9850e71c7767e1"
+    },
+    {
+      "path": "evidence/r4/R4_dc_pos0p5V.png",
+      "bytes": 74202,
+      "sha256": "127158b1e2ffd913d44533793cb6630d0bb9dc5bfc4692f03d1c80d4d4857edf",
+      "source_sha256": "127158b1e2ffd913d44533793cb6630d0bb9dc5bfc4692f03d1c80d4d4857edf"
+    },
+    {
+      "path": "evidence/r5/R5_tempsensor_ccs.csv",
+      "bytes": 433,
+      "sha256": "f6c1f3f603aa0b29358db9502f4b8637155188259a0617b7d524ec67c9a8d84d",
+      "source_sha256": "68508342a53de935ec96d10838c3130e42a6ce5d038a2a4e4d2183920f876dad"
+    },
+    {
+      "path": "evidence/r5/R5_tempsensor_heat_ccs.csv",
+      "bytes": 32178,
+      "sha256": "258da8a49c26e4f3ed8043dc7bc78ffe67c8ed6044d38227054203a1a987a53b",
+      "source_sha256": "3391c404e997ed7011f2afb9498f31dd163b67c183fb0138133f8223e484bce8"
+    },
+    {
+      "path": "evidence/r5/R5_tempsensor_heat_ccs.png",
+      "bytes": 93008,
+      "sha256": "568a427e1a834d9eaa040b16118361925a1ece1bbfae8e90b0b96166061a33a0",
+      "source_sha256": "568a427e1a834d9eaa040b16118361925a1ece1bbfae8e90b0b96166061a33a0"
+    },
+    {
+      "path": "evidence/r5/R5_tempsensor_isr_CH3.csv",
+      "bytes": 33301,
+      "sha256": "5ff9ca1825b8db271bdd0fc2b404f98be2dc652a991f32220c5aff2e4541b5b7",
+      "source_sha256": "7d5925b1f7e56cc2825fa5bb7fa800c722c4bcb40565b4defbf01fc207e20d00"
+    },
+    {
+      "path": "evidence/r5/R5_tempsensor_isr_CH3.png",
+      "bytes": 87866,
+      "sha256": "79a993f0643bea5b60032066a7f91a9ab9375265cdc80e35c6e87d37a9ba04e3",
+      "source_sha256": "79a993f0643bea5b60032066a7f91a9ab9375265cdc80e35c6e87d37a9ba04e3"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/.ccsproject",
+      "bytes": 140,
+      "sha256": "cf4bf457d69116b99e7bcf47c259c315fd7e41920c0607dc84361e739b57b44c",
+      "source_sha256": "cf4bf457d69116b99e7bcf47c259c315fd7e41920c0607dc84361e739b57b44c"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/.cproject",
+      "bytes": 23665,
+      "sha256": "02b891144d47fcefdbf2358e136550f06228c3cfe9c8336fb9a2cb7c1feb581b",
+      "source_sha256": "64d126800f72bd67eb317a192b86d557702c36b557ffd746f79a0614e0d5682a"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/.project",
+      "bytes": 844,
+      "sha256": "4e8b2b18a903d617bd96999b011f947cc6aac1adc3975064de219ff6f074df69",
+      "source_sha256": "4e8b2b18a903d617bd96999b011f947cc6aac1adc3975064de219ff6f074df69"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/280049C_FLASH_lnk.cmd",
+      "bytes": 5890,
+      "sha256": "34c2712d874b636563b7840197480ec1fd824225d83de78bc6dff9cf4778635c",
+      "source_sha256": "34c2712d874b636563b7840197480ec1fd824225d83de78bc6dff9cf4778635c"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/280049C_RAM_lnk.cmd",
+      "bytes": 2044,
+      "sha256": "f71ccc290c5153921a101a052d657f80cd487eef725856ece27d0d3e7a93ed1d",
+      "source_sha256": "f71ccc290c5153921a101a052d657f80cd487eef725856ece27d0d3e7a93ed1d"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/Init.c",
+      "bytes": 13018,
+      "sha256": "32ee7031bac30b5387cf4cdf13742bb8fcdf4a878b983d3c62b78fa508c6d1f5",
+      "source_sha256": "32ee7031bac30b5387cf4cdf13742bb8fcdf4a878b983d3c62b78fa508c6d1f5"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/Init.h",
+      "bytes": 5937,
+      "sha256": "ae3258794f1d130af810a63978626b9b3441fa812d412158a00f4197bb5669a9",
+      "source_sha256": "ae3258794f1d130af810a63978626b9b3441fa812d412158a00f4197bb5669a9"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_adc.c",
+      "bytes": 3796,
+      "sha256": "db93301a068f4ca035c9652c9f0cb878855ad9fe946947463ba852feaefd4867",
+      "source_sha256": "db93301a068f4ca035c9652c9f0cb878855ad9fe946947463ba852feaefd4867"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_codestartbranch.asm",
+      "bytes": 4723,
+      "sha256": "e4dbc97f33957b2f8f67ee0eb068efabe8360a4914d41c34824fe6ab8902d775",
+      "source_sha256": "e4dbc97f33957b2f8f67ee0eb068efabe8360a4914d41c34824fe6ab8902d775"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_cputimers.c",
+      "bytes": 5462,
+      "sha256": "435f628654990eddd8fbf7f1433fa48a2e103e8d91b75b7ce4b03ceb018b092e",
+      "source_sha256": "435f628654990eddd8fbf7f1433fa48a2e103e8d91b75b7ce4b03ceb018b092e"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_defaultisr.c",
+      "bytes": 58154,
+      "sha256": "10f975334ec16802a4ab164a0645ed40f1faa241632e37cacde67fa5ad42c05a",
+      "source_sha256": "10f975334ec16802a4ab164a0645ed40f1faa241632e37cacde67fa5ad42c05a"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_globalvariabledefs.c",
+      "bytes": 25001,
+      "sha256": "80e96b87daf74eae91984c80ef4b25efeb9c00732c92ac0d49b58fcc4ee9754f",
+      "source_sha256": "80e96b87daf74eae91984c80ef4b25efeb9c00732c92ac0d49b58fcc4ee9754f"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_gpio.c",
+      "bytes": 13569,
+      "sha256": "d0e7d914353814b5a1d7e9370bf7130d271b91acd53ffb180ef5a5d46c2b9518",
+      "source_sha256": "d0e7d914353814b5a1d7e9370bf7130d271b91acd53ffb180ef5a5d46c2b9518"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_headers_nonbios.cmd",
+      "bytes": 13278,
+      "sha256": "3cd64b7b732b6b3f20cd44f96fc2116b6858bff36b38a2deb232baba60dddea8",
+      "source_sha256": "3cd64b7b732b6b3f20cd44f96fc2116b6858bff36b38a2deb232baba60dddea8"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_piectrl.c",
+      "bytes": 3830,
+      "sha256": "49f6fbfee347ea3b409dedcba2aaee6df4a124f8a630c93419a071cc96748d17",
+      "source_sha256": "49f6fbfee347ea3b409dedcba2aaee6df4a124f8a630c93419a071cc96748d17"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_pievect.c",
+      "bytes": 16540,
+      "sha256": "c06496587498bfe4e8be3ad7a5046cd602624974ab6ef78c01207081aa053ae6",
+      "source_sha256": "c06496587498bfe4e8be3ad7a5046cd602624974ab6ef78c01207081aa053ae6"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_sysctrl.c",
+      "bytes": 24061,
+      "sha256": "f7ea89d28d32114d585db3ac8764fb6459652bbea35887ff6651a03438b70a99",
+      "source_sha256": "f7ea89d28d32114d585db3ac8764fb6459652bbea35887ff6651a03438b70a99"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/f28004x_usdelay.asm",
+      "bytes": 4108,
+      "sha256": "d6356a9a5162849cdd8bb6c87acd6e90eb76936f3cff6d3c2f76eba0b4c653a0",
+      "source_sha256": "d6356a9a5162849cdd8bb6c87acd6e90eb76936f3cff6d3c2f76eba0b4c653a0"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/main.c",
+      "bytes": 2252,
+      "sha256": "3b9877a6c59bd64b554866721fbf2e3d738a17a584588378f3e2e3a61cdba81f",
+      "source_sha256": "3b9877a6c59bd64b554866721fbf2e3d738a17a584588378f3e2e3a61cdba81f"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_HW/targetConfigs/TMS320F280049C.ccxml",
+      "bytes": 5232,
+      "sha256": "7c4aea4e738483cb54c89a5f0cd236a6d1af5ab24ed5d36eec116e2a59e45bef",
+      "source_sha256": "7c4aea4e738483cb54c89a5f0cd236a6d1af5ab24ed5d36eec116e2a59e45bef"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/.ccsproject",
+      "bytes": 140,
+      "sha256": "cf4bf457d69116b99e7bcf47c259c315fd7e41920c0607dc84361e739b57b44c",
+      "source_sha256": "cf4bf457d69116b99e7bcf47c259c315fd7e41920c0607dc84361e739b57b44c"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/.cproject",
+      "bytes": 23671,
+      "sha256": "3433087ee32d3b01692f52c22077947e0a79398f4ada1297e498acb62b1e67d5",
+      "source_sha256": "64d126800f72bd67eb317a192b86d557702c36b557ffd746f79a0614e0d5682a"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/.project",
+      "bytes": 850,
+      "sha256": "4354eafa5f541b8d7025170c782a21f03551e62e4b2a289c4f8ac0492ff75fda",
+      "source_sha256": "4e8b2b18a903d617bd96999b011f947cc6aac1adc3975064de219ff6f074df69"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/280049C_FLASH_lnk.cmd",
+      "bytes": 5890,
+      "sha256": "34c2712d874b636563b7840197480ec1fd824225d83de78bc6dff9cf4778635c",
+      "source_sha256": "34c2712d874b636563b7840197480ec1fd824225d83de78bc6dff9cf4778635c"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/280049C_RAM_lnk.cmd",
+      "bytes": 2044,
+      "sha256": "f71ccc290c5153921a101a052d657f80cd487eef725856ece27d0d3e7a93ed1d",
+      "source_sha256": "f71ccc290c5153921a101a052d657f80cd487eef725856ece27d0d3e7a93ed1d"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/Init.c",
+      "bytes": 6336,
+      "sha256": "93f9ae9ff7df221df0bec376bbe9af6ff07628e4b0039a10fa0da740ab82049b",
+      "source_sha256": "93f9ae9ff7df221df0bec376bbe9af6ff07628e4b0039a10fa0da740ab82049b"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/Init.h",
+      "bytes": 3593,
+      "sha256": "bf971dd7aab26e9f7698602fe36d32a34f51cdcd414c142d774be4260db0fe3b",
+      "source_sha256": "bf971dd7aab26e9f7698602fe36d32a34f51cdcd414c142d774be4260db0fe3b"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_adc.c",
+      "bytes": 3796,
+      "sha256": "db93301a068f4ca035c9652c9f0cb878855ad9fe946947463ba852feaefd4867",
+      "source_sha256": "db93301a068f4ca035c9652c9f0cb878855ad9fe946947463ba852feaefd4867"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_codestartbranch.asm",
+      "bytes": 4723,
+      "sha256": "e4dbc97f33957b2f8f67ee0eb068efabe8360a4914d41c34824fe6ab8902d775",
+      "source_sha256": "e4dbc97f33957b2f8f67ee0eb068efabe8360a4914d41c34824fe6ab8902d775"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_cputimers.c",
+      "bytes": 5462,
+      "sha256": "435f628654990eddd8fbf7f1433fa48a2e103e8d91b75b7ce4b03ceb018b092e",
+      "source_sha256": "435f628654990eddd8fbf7f1433fa48a2e103e8d91b75b7ce4b03ceb018b092e"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_defaultisr.c",
+      "bytes": 54339,
+      "sha256": "d54cce25412ea619b6aacc8d7be8de3326c5eb89f2915fcddb446d1a8e044683",
+      "source_sha256": "d54cce25412ea619b6aacc8d7be8de3326c5eb89f2915fcddb446d1a8e044683"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_globalvariabledefs.c",
+      "bytes": 25001,
+      "sha256": "80e96b87daf74eae91984c80ef4b25efeb9c00732c92ac0d49b58fcc4ee9754f",
+      "source_sha256": "80e96b87daf74eae91984c80ef4b25efeb9c00732c92ac0d49b58fcc4ee9754f"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_gpio.c",
+      "bytes": 13569,
+      "sha256": "d0e7d914353814b5a1d7e9370bf7130d271b91acd53ffb180ef5a5d46c2b9518",
+      "source_sha256": "d0e7d914353814b5a1d7e9370bf7130d271b91acd53ffb180ef5a5d46c2b9518"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_headers_nonbios.cmd",
+      "bytes": 13278,
+      "sha256": "3cd64b7b732b6b3f20cd44f96fc2116b6858bff36b38a2deb232baba60dddea8",
+      "source_sha256": "3cd64b7b732b6b3f20cd44f96fc2116b6858bff36b38a2deb232baba60dddea8"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_piectrl.c",
+      "bytes": 3830,
+      "sha256": "49f6fbfee347ea3b409dedcba2aaee6df4a124f8a630c93419a071cc96748d17",
+      "source_sha256": "49f6fbfee347ea3b409dedcba2aaee6df4a124f8a630c93419a071cc96748d17"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_pievect.c",
+      "bytes": 16540,
+      "sha256": "c06496587498bfe4e8be3ad7a5046cd602624974ab6ef78c01207081aa053ae6",
+      "source_sha256": "c06496587498bfe4e8be3ad7a5046cd602624974ab6ef78c01207081aa053ae6"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_sysctrl.c",
+      "bytes": 24061,
+      "sha256": "f7ea89d28d32114d585db3ac8764fb6459652bbea35887ff6651a03438b70a99",
+      "source_sha256": "f7ea89d28d32114d585db3ac8764fb6459652bbea35887ff6651a03438b70a99"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/f28004x_usdelay.asm",
+      "bytes": 4108,
+      "sha256": "d6356a9a5162849cdd8bb6c87acd6e90eb76936f3cff6d3c2f76eba0b4c653a0",
+      "source_sha256": "d6356a9a5162849cdd8bb6c87acd6e90eb76936f3cff6d3c2f76eba0b4c653a0"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/main.c",
+      "bytes": 1212,
+      "sha256": "e63b3bd9f489047e5e2fb424c8a93e95e1c62d2244d63871fe046f32d1700c9c",
+      "source_sha256": "e63b3bd9f489047e5e2fb424c8a93e95e1c62d2244d63871fe046f32d1700c9c"
+    },
+    {
+      "path": "firmware/ADC_DAC_PGA_R3_stats/targetConfigs/TMS320F280049C.ccxml",
+      "bytes": 5232,
+      "sha256": "7c4aea4e738483cb54c89a5f0cd236a6d1af5ab24ed5d36eec116e2a59e45bef",
+      "source_sha256": "7c4aea4e738483cb54c89a5f0cd236a6d1af5ab24ed5d36eec116e2a59e45bef"
+    }
+  ]
+}
