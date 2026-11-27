@@ -21,11 +21,17 @@
 
 固定接線包含 S 經 10 kΩ 到 J7-69、J7-70 經 20 kΩ 到 J7-69、以及 J8-80 到兩級 RC 濾波器。進入項目 4 時，DACA 才在 J7-70 提供 1.65 V 偏壓。
 
+下方的 SVG 接線圖沿用原 HTML 的 A～D 配置，兩級 RC 標示依實際配置修訂為每級 9 kΩ、2.5 nF。每組接線圖後的 Mermaid 說明取樣、觸發與訊號流向。
+
 **切換 J15 的順序很重要。** 改線前先關閉兩台訊號源。進入外部參考組態時，先在 J15 拔開的狀態載入並執行 `HW_PART=11`，再用電表量 TP3 的 VDDA。把外部參考設為 3.30 V 與 VDDA 實測值中較低的一個，本次用 3.280 V。電源限流設為 50 mA，輸出關閉時才接 J15-1 與 J15-2，之後先開參考電源，再開 GI。切回內部參考前先關閉並物理拔掉 J15 的兩條線。內部參考模式會在 J15-1 輸出約 1.65 V。
 
 ## 項目 1、2｜內外部參考與 330 pF 濾波
 
 `HW_PART=10` 使用內部 3.3 V 滿刻度，`11` 使用 J15 外部參考。兩支 ADC 輸入共用同一個 DC 2.00 V 訊號源，但各自串 10 kΩ。A3 的 C27 未裝，A4 的 C32 已裝 330 pF 對地。取樣時 ePWM1 在計數器歸零送出 SOCA，依序觸發 ADCA SOC0／SOC1。EOC1 後的中斷記錄兩通道的最小、最大與平均值，每個窗 10,000 筆。
+
+![配置 B，項目 1、2 的內部參考接線。GI 接 S，Rb 接 ADCINA4，J15 保持拔開。](diagrams/configuration-b.svg)
+
+![配置 C，項目 1、2 的外部參考接線。在配置 B 的基礎上，將 Keithley 接到 J15。](diagrams/configuration-c.svg)
 
 ```mermaid
 flowchart LR
@@ -62,6 +68,8 @@ flowchart LR
 ## 項目 3｜ADC 控制 PWM 責任週期
 
 用 `HW_PART=3`，J15 拔開。Keithley 經 Ra 10 kΩ 驅動 A3，設定 10 mA 限流，依序給 0、0.825、1.650、2.475、3.300 V。從 CCS 讀 `adcVal` 與 `cmpaVal`，用 CH3 量高脈寬及週期，CH4 看濾波後的平均值。ePWM1 以 100 MHz、`TBPRD=999` 向上計數。ADC 碼四捨五入轉為 `CMPA` 0–1000，ADC 碼 ≤12 強制 0%，≥4083 強制 100%。
+
+![配置 A，項目 3 的接線。Keithley 接 S，CH3 量 PWM，CH4 量兩級 RC 輸出。](diagrams/configuration-a.svg)
 
 ```mermaid
 flowchart LR
@@ -100,6 +108,8 @@ flowchart LR
 ## 項目 4｜DAC、PGA、ADC 與 PWM 重建雙極性訊號
 
 用 `HW_PART=4`，拔掉 J15 與連到 J5-46 的 Rb。GI 經 10 kΩ、DACA 的 1.65 V 經 20 kΩ 合到 J7-69。PGA2 的內部增益為 ×3，其輸出由 ADCA SOC0 讀 ADCINA12。理想 PGA 輸出是 1.65 V 加上兩倍的 S 點輸入，所以 ±0.5 V 的訊號會落在約 0.65–2.65 V。中斷把同一筆 ADC 碼直接送 DACB，並換算為 ePWM1A 的 `CMPA`。比較 CH2 的 DACB 與 CH4 的 PWM 低通輸出。
+
+![配置 D，項目 4 的接線。拔除 J15 與 Rb，CH2 量 DACB，CH4 量 RC_OUT。](diagrams/configuration-d.svg)
 
 ```mermaid
 flowchart LR
@@ -166,6 +176,8 @@ GI 設為 High-Z、1 kHz、1.00 Vpp、偏移 0 V。總覽用 250 µs/div 比較 
 ## 項目 5（選做）｜PWM 觸發晶片內部溫度感測器
 
 用 `HW_PART=5`，J15 拔開且 S 點不加訊號。ePWM1 SOCA 每 10 µs 觸發 ADCB SOC0 的內部溫感通道 B14，取樣窗 700 ns。中斷翻轉 GPIO0 並將 4096 筆 ADC 碼平均，以晶片出廠校正值換算攝氏溫度。用 CH3 看 ISR 時序，溫度則在 CCS 讀 `tempRawAvg`、`tempC_ext`，外部校正公式的整數輸出變數名稱為 `tempC_ext`，本實驗的 ADC 硬體仍用內部參考。
+
+![配置 A，項目 5 沿用相同接線並關閉 Keithley 輸出，CH3 量 GPIO0 中斷標記。](diagrams/configuration-a.svg)
 
 ```mermaid
 flowchart LR

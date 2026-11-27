@@ -1,6 +1,30 @@
 {
-  "description": "SHA-256 hashes of exported firmware and evidence. Paths are relative to this project. Matching hashes indicate a byte-for-byte copy.",
+  "description": "SHA-256 hashes of exported firmware, evidence, and wiring diagrams. Paths are relative to this project. Matching hashes indicate a byte-for-byte copy. Wiring source hashes refer to the SVG blocks embedded in the original HTML.",
   "files": [
+    {
+      "path": "diagrams/configuration-a.svg",
+      "bytes": 6454,
+      "sha256": "13b28a4b5d9cbdf8466b55ce915cefc80078910c58da2e25b69f7ca0849cc583",
+      "source_sha256": "2beaef8272c0ac7dbb83c847e492a5f74a7d4ea1d0d2a633228208b89ca61661"
+    },
+    {
+      "path": "diagrams/configuration-b.svg",
+      "bytes": 6335,
+      "sha256": "dfe2b8b3390baa81071c8aa8ac368ed0b656e83f3caea3dcaf530ffd818664b1",
+      "source_sha256": "3e7320c54e841605b4391e445c26b05ad9967c63d302fd0f76b3227b0801f63e"
+    },
+    {
+      "path": "diagrams/configuration-c.svg",
+      "bytes": 6022,
+      "sha256": "ff067108de4c3efd8e1ad7855ddc10640e07bb47469438c18c33e13afc999666",
+      "source_sha256": "756f5bbc44d7b85e3d165f1468ab9b2aa38b3d707f086fc5b42f4cc129de33db"
+    },
+    {
+      "path": "diagrams/configuration-d.svg",
+      "bytes": 6149,
+      "sha256": "4e2566e840713b6f235b0bbbe6207cf5f01c74ae4f125328e913475c71609a70",
+      "source_sha256": "bb98ea3bd63176600e0427ff2577b59de4092b16418b30519ef1ce8bf70dd1ad"
+    },
     {
       "path": "evidence/r1-r2/R12_ext_ccs.csv",
       "bytes": 2344,

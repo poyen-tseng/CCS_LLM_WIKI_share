@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="601" viewBox="0 0 730 601" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">配置 C｜Keithley 接 J15 · 項目 1、2 外部參考</title>
+  <desc id="diagram-description">保留 B 的輸入接線，另將關閉輸出的 Keithley 正負端接到 J15。</desc>
+  <style>
+    .w {stroke:#334155;stroke-width:2;fill:none}
+    .add {stroke:#16a34a;stroke-width:3.5;fill:none}
+    .del {stroke:#dc2626;stroke-width:2.5;stroke-dasharray:7 5;fill:none}
+    .off {stroke:#94a3b8;stroke-width:2;stroke-dasharray:4 4;fill:none}
+    .box {fill:#f8fafc;stroke:#334155;stroke-width:1.5}
+    .pin {fill:#eff6ff;stroke:#1d4ed8;stroke-width:1.5}
+    .r {fill:#fff7ed;stroke:#c2410c;stroke-width:1.5}
+    .ch {fill:#fde68a;stroke:#b45309}
+    .t {font:13px "Microsoft JhengHei","Noto Sans CJK TC","PingFang TC",sans-serif;fill:#0f172a}
+    .s {font:11px "Microsoft JhengHei","Noto Sans CJK TC","PingFang TC",sans-serif;fill:#475569}
+    .g {font:bold 12px "Microsoft JhengHei","Noto Sans CJK TC","PingFang TC",sans-serif;fill:#16a34a}
+    .x {font:bold 12px "Microsoft JhengHei","Noto Sans CJK TC","PingFang TC",sans-serif;fill:#dc2626}
+    .n {font:12px "Microsoft JhengHei","Noto Sans CJK TC","PingFang TC",sans-serif;fill:#64748b}
+    .heading {font:bold 16px "Microsoft JhengHei","Noto Sans CJK TC","PingFang TC",sans-serif;fill:#0f172a}
+  </style>
+  <rect width="730" height="601" fill="#fff"/>
+  <rect x="0.5" y="0.5" width="729" height="600" rx="8" fill="none" stroke="#cbd5e1"/>
+  <rect x="0" y="0" width="730" height="39" rx="7" fill="#f1f5f9"/>
+  <text class="heading" x="16" y="25">配置 C｜Keithley 接 J15 · 項目 1、2 外部參考</text>
+  <g transform="translate(0 43)">
+    <rect class="box" x="10" y="20" width="130" height="46" rx="6"/><text class="t" x="75" y="40" text-anchor="middle">Rigol GI (+)</text><text class="s" x="75" y="57" text-anchor="middle">DC 2.00 V、High-Z</text>
+    <path class="w" d="M140 43H190V90"/>
+    <rect class="box" x="10" y="110" width="130" height="50" rx="6" style="stroke:#16a34a;stroke-width:2.5"/><text class="t" x="75" y="131" text-anchor="middle">Keithley 2281S</text><text class="s" x="75" y="149" text-anchor="middle">≤ VDDA、限流 50 mA</text>
+    <circle cx="190" cy="90" r="4" fill="#334155"/><text class="t" x="174" y="108">S</text>
+    <path class="w" d="M190 90H240M310 90H470M360 90V30H385M455 30H470M215 90V200H240M310 200H470"/><circle cx="360" cy="90" r="4" fill="#334155"/>
+    <rect class="r" x="240" y="80" width="70" height="20"/><text class="s" x="275" y="94" text-anchor="middle">Ra 10kΩ</text>
+    <rect class="r" x="385" y="20" width="70" height="20"/><text class="s" x="420" y="34" text-anchor="middle">Rc 20kΩ</text>
+    <rect class="r" x="240" y="190" width="70" height="20"/><text class="s" x="275" y="204" text-anchor="middle">Rb 10kΩ</text>
+    <rect class="pin" x="470" y="12" width="190" height="36" rx="4"/><text class="t" x="565" y="35" text-anchor="middle">J7.70 DACA_OUT</text>
+    <rect class="pin" x="470" y="72" width="190" height="36" rx="4"/><text class="t" x="565" y="95" text-anchor="middle">J7.69 ADCINA3/PGA2_IN</text>
+    <rect class="pin" x="470" y="182" width="190" height="36" rx="4"/><text class="t" x="565" y="205" text-anchor="middle">J5.46 ADCINA4（板載 330 pF）</text>
+    <rect class="pin" x="470" y="250" width="190" height="36" rx="4"/><text class="t" x="565" y="273" text-anchor="middle">J3.30 DACB_OUT</text>
+    <path class="add" d="M140 145H150V330H470M140 155H160V350H470"/><text class="g" x="175" y="322">＋ Keithley(+)→J15.1、(−)→J15.2</text>
+    <rect class="pin" x="470" y="318" width="190" height="50" rx="4" style="stroke:#16a34a;stroke-width:2.5"/><text class="t" x="565" y="338" text-anchor="middle">J15.1 (+) VREFHI</text><text class="t" x="565" y="358" text-anchor="middle">J15.2 (−) GND</text>
+    <rect class="ch" x="200" y="52" width="46" height="22" rx="4"/><text class="t" x="223" y="68" text-anchor="middle">CH1</text>
+    <rect class="ch" x="668" y="256" width="52" height="24" rx="4"/><text class="t" x="694" y="273" text-anchor="middle">CH2</text>
+    <rect class="ch" x="5" y="416" width="48" height="24" rx="4"/><text class="t" x="29" y="433" text-anchor="middle">CH3</text>
+    <rect class="pin" x="60" y="410" width="130" height="36" rx="4"/><text class="s" x="125" y="432" text-anchor="middle">J8.80 EPWM1A/GPIO0</text>
+    <path class="w" d="M190 428H215M275 428H335M395 428H470M305 428V448M295 448H315M295 454H315M305 454V466M430 428V448M420 448H440M420 454H440M430 454V466"/>
+    <rect class="r" x="215" y="418" width="60" height="20"/><text class="s" x="245" y="432" text-anchor="middle">9 kΩ</text>
+    <rect class="r" x="335" y="418" width="60" height="20"/><text class="s" x="365" y="432" text-anchor="middle">9 kΩ</text>
+    <text class="s" x="318" y="456">2.5 nF</text><text class="s" x="443" y="456">2.5 nF</text>
+    <rect class="pin" x="470" y="410" width="190" height="36" rx="4"/><text class="t" x="565" y="433" text-anchor="middle">RC 輸出點</text>
+    <rect class="ch" x="668" y="416" width="52" height="24" rx="4"/><text class="t" x="694" y="433" text-anchor="middle">CH4</text>
+    <text class="n" x="10" y="508">只加這 2 條線，其他全部不動</text>
+    <path class="w" d="M223 74V90M660 268H668M53 428H60M660 428H668"/>
+    <circle cx="223" cy="90" r="3" fill="#334155"/>
+    <circle cx="305" cy="428" r="3" fill="#334155"/>
+    <circle cx="430" cy="428" r="3" fill="#334155"/>
+    <circle cx="215" cy="90" r="3" fill="#334155"/>
+  </g>
+  <path d="M10 561H720" stroke="#e2e8f0"/>
+  <g>
+    <path class="w" d="M16 580h32"/><text class="t" x="57" y="584">保留</text>
+    <path class="add" d="M180 580h32"/><text class="t" x="221" y="584">新接</text>
+    <path class="del" d="M344 580h32"/><text class="t" x="385" y="584">拔除</text>
+    <path class="off" d="M508 580h32"/><text class="t" x="549" y="584">不接</text>
+  </g>
+</svg>

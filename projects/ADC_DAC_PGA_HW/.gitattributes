@@ -2,4 +2,5 @@
 firmware/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
 firmware/**/f28004x_defaultisr.c whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof,-space-before-tab
 evidence/** -text whitespace=cr-at-eol
+diagrams/*.svg text eol=lf
 *.png binary
