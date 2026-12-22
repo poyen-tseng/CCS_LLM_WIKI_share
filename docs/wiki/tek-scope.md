@@ -166,6 +166,14 @@ NORM 模式等不到觸發時（例如準位 8 V），`tek_measure` 與 `tek_cap
 
 原始資料：`tools/JEV_accel/results/tek_timer_baseline_20261103/`、`tek_timer_optimized_20261103/`、`tek_timer_comparison_20261103.json`。報告截圖一律使用預設的硬體原生白底（`HARDC:INKS ON`、`white=True`、`tek_screenshot(white_background=True)`），禁止對黑底截圖做 `ImageOps.invert` 反相。
 
+## 量 I²C 時序（2026-12-22 實測）
+
+- 每筆只有 2500 點。100 µs/div 的取樣間隔是 0.4 µs，足夠解出位元組，不足以量時序。10 µs/div 是 40 ns，適合量週期與高低電位時間；100 ns/div 是 0.4 ns，適合量邊緣。
+- 一次 45 拍的讀取約 450 µs，用 10 µs/div 分五段，靠移動水平位置各觸發一次讀取。觸發用 SDA 下降緣、約 1.65 V、NORMAL、單次。
+- 單獨解碼分段波形會從位元組中間開始而得到錯誤內容，位元組一律用完整波形解。
+- 顯示設為點狀時，快速邊緣在截圖上幾乎看不見。需要截圖時用 `DIS:STY VEC`。CSV 不受影響。
+- USB 重插後仍然逾時，用上文的 `INITIATE_CLEAR` 恢復，不必重開機。
+
 ## 尚未做
 
 - 游標（`CURS:`）工具；Keysight 的 `ks_markers` 在這台沒有對應的 MCP 工具。

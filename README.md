@@ -71,6 +71,10 @@ JEV 的公開專案路徑相對於 `tools/JEV_accel/` 解析，私人專案透�
 
 [ADC_DAC_PGA_HW](projects/ADC_DAC_PGA_HW/README.md) 包含五項 F280049C 實驗的 CCS 韌體、接線圖與實測證據，從 ADC 參考與濾波比較、ADC 控制 PWM，到 DAC／PGA 雙極性輸入及晶片內部溫度量測。
 
+## I2C_MCP4551_HW（Report 5）
+
+[I2C_MCP4551_HW](projects/I2C_MCP4551_HW/README.md) 用 F280049C 的 I2CA 讀寫數位電位器 MCP4551，包含 CCS 韌體、接線圖、解碼工具與兩次實驗的示波器數據。第一次實驗完成寫入與復原；第二次只有唯讀部分，進度見 [STATUS.md](projects/I2C_MCP4551_HW/STATUS.md)。
+
 ## MCP
 
 給人閱讀的 [示波器網路設定](docs/wiki/scope-network-setup.md) 說明兩台示波器與 Windows 網卡的 IP、遮罩、閘道、DNS、面板操作與連線驗證。

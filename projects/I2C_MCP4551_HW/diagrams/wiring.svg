@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 548" role="img" aria-labelledby="figtitle desc" font-family="Arial, Microsoft JhengHei, sans-serif" font-weight="bold" font-size="18" fill="#16334b">
+<title id="figtitle">LAUNCHXL-F280049C 與 MCP4551 單顆接線圖</title><desc id="desc">J1.1 接 8 和 5。J3.22 接 1、4、7。J1.9 接 2，J1.10 接 3，兩線分別上拉至 3.3 V。CH1 直接第 2 腳，CH2 直接第 3 腳，CH3 直接第 6 腳 P0W，CH4 不接。</desc>
+<rect width="1120" height="548" fill="#fff"/>
+<rect x="14" y="70" width="277" height="444" rx="18" fill="#e4f3f0" stroke="#76aba1" stroke-width="2"/>
+<text x="35" y="104" fill="#006756" font-size="20">LAUNCHXL-F280049C</text>
+<text x="35" y="132" font-size="15" fill="#486b6a">Site 1　功能示意，非實體比例</text>
+<rect x="32" y="152" width="243" height="59" rx="8" fill="#fff"/>
+<rect x="32" y="235" width="243" height="52" rx="8" fill="#fff"/>
+<rect x="32" y="308" width="243" height="52" rx="8" fill="#fff"/>
+<rect x="32" y="451" width="243" height="52" rx="8" fill="#fff"/>
+<g font-size="19"><text x="46" y="188">J1.1</text><text x="46" y="267">J1.9</text><text x="46" y="340">J1.10</text><text x="46" y="483">J3.22</text></g>
+<text x="133" y="188" fill="#b92f41">3.3 V</text><text x="133" y="267" fill="#005da6">GPIO37</text>
+<text x="133" y="340" fill="#663bb0">GPIO35</text><text x="133" y="483">GND</text>
+<text x="46" y="401" font-size="16">S3.1 = 1　 /　 S4 = 0</text><text x="46" y="426" font-size="15" fill="#486b6a">J3.21 為 5 V，本圖不用</text>
+<text x="774" y="32" text-anchor="middle" font-size="21">MCP4551-103E/MS</text>
+<g fill="#cbd6dc" stroke="#99aeb8" stroke-width="1.4">
+<rect x="615" y="175" width="318" height="26" rx="4"/><rect x="615" y="248" width="318" height="26" rx="4"/><rect x="615" y="321" width="318" height="26" rx="4"/><rect x="615" y="394" width="318" height="26" rx="4"/></g>
+<rect x="650" y="135" width="248" height="315" rx="15" fill="#1b354a"/>
+<path d="M753 135 a21 21 0 0 0 42 0" fill="#fff"/>
+<circle cx="672" cy="155" r="6" fill="#ffd26b"/>
+<g fill="white" font-size="18"><text x="665" y="194"><tspan fill="#ffdc8b">1</tspan>　HVC/A0</text><text text-anchor="end" x="883" y="194">VDD　<tspan fill="#ffdc8b">8</tspan></text><text x="665" y="267"><tspan fill="#ffdc8b">2</tspan>　SCL</text><text text-anchor="end" x="883" y="267">P0B　<tspan fill="#ffdc8b">7</tspan></text><text x="665" y="340"><tspan fill="#ffdc8b">3</tspan>　SDA</text><text text-anchor="end" x="883" y="340">P0W　<tspan fill="#ffdc8b">6</tspan></text><text x="665" y="413"><tspan fill="#ffdc8b">4</tspan>　VSS</text><text text-anchor="end" x="883" y="413">P0A　<tspan fill="#ffdc8b">5</tspan></text></g>
+<text x="774" y="305" text-anchor="middle" font-size="15" fill="#b5c9d5">MSOP-8　頂視</text>
+<text x="635" y="125" font-size="15" fill="#8f5100">● 第 1 腳</text>
+<g data-net="v" fill="#bc3240"><path d="M255 182H325V68H956V188H933 M956 68H1024V97 M933 407H971" fill="none" stroke="#bc3240" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="255" cy="182" r="7"/><circle cx="956" cy="68" r="6"/><circle cx="956" cy="188" r="5"/>
+<text x="323" y="51">3.3 V　電源</text>
+<rect x="970" y="389" width="112" height="36" rx="7" fill="#ffe6e4"/><text x="991" y="414">3.3 V</text>
+</g>
+<g data-net="g" stroke="#334659" stroke-width="4" fill="none" stroke-linejoin="round">
+<path d="M255 477H584V407H615 M615 188H590 M933 261H971 M1024 112V145 M1006 145H1042 M1012 152H1036 M1018 159H1030"/>
+<circle cx="255" cy="477" r="5" fill="#334659"/></g>
+<g data-net="g"><rect x="517" y="170" width="75" height="36" rx="7" fill="#e5ecf2"/><text x="531" y="195">GND</text>
+<rect x="970" y="243" width="112" height="36" rx="7" fill="#e5ecf2"/><text x="1002" y="268">GND</text>
+<text x="424" y="505" text-anchor="middle">共地　1、4、7</text><text x="1050" y="154" font-size="15">GND</text></g>
+<path d="M1006 97H1042 M1006 112H1042" fill="none" stroke="#324356" stroke-width="4"/>
+<text x="985" y="50" font-size="16">C1  0.1 µF</text>
+<g data-net="scl" fill="#005da6"><path d="M255 261H615 M382 261V201" stroke="#006ac1" stroke-width="4" fill="none"/>
+<circle cx="255" cy="261" r="7"/><circle cx="382" cy="261" r="7"/><circle cx="382" cy="68" r="6" fill="#bc3240"/>
+<path d="M382 68V132" stroke="#bc3240" stroke-width="4"/><rect x="371" y="132" width="22" height="69" fill="#fff4d6" stroke="#886117" stroke-width="2.5" rx="3"/>
+<text x="410" y="160" fill="#785111">R1</text><text x="410" y="184" fill="#785111">10 kΩ</text>
+<path d="M415 234V261" stroke="#008158" stroke-width="4"/><circle cx="415" cy="261" r="6" stroke="white" stroke-width="2" fill="#008158"/><text x="439" y="246">SCL　時脈　CH1</text></g>
+<g data-net="sda" fill="#693ab2"><path d="M255 334H615 M382 334V361" stroke="#7841c0" stroke-width="4" fill="none"/>
+<circle cx="255" cy="334" r="7"/><circle cx="382" cy="334" r="7"/>
+<rect x="371" y="361" width="22" height="62" fill="#fff4d6" stroke="#886117" stroke-width="2.5" rx="3"/>
+<path d="M382 423V433" stroke="#bc3240" stroke-width="4"/><rect x="338" y="433" width="88" height="32" rx="8" fill="#ffe6e4"/>
+<text x="352" y="456" fill="#bc3240">3.3 V</text>
+<text x="410" y="389" fill="#785111">R2</text><text x="410" y="413" fill="#785111">10 kΩ</text><path d="M415 307V334" stroke="#008158" stroke-width="4"/><circle cx="415" cy="334" r="6" stroke="white" stroke-width="2" fill="#008158"/><text x="439" y="319">SDA　資料　CH2</text></g>
+<g data-net="w"><path d="M933 334H980" stroke="#008158" stroke-width="4"/><circle cx="980" cy="334" r="6" fill="#008158"/><text x="993" y="340" fill="#006851" font-size="17">CH3 直接</text></g>
+<text x="647" y="492" fill="#405868" font-size="16">所有 3.3 V 都接 J1.1，所有 GND 都接 J3.22。</text>
+<text x="647" y="518" fill="#405868" font-size="16">C1 靠近 IC，跨接 8 與 4。三支地夾均接 GND。</text>
+</svg>

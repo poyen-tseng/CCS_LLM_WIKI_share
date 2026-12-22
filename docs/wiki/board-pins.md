@@ -30,6 +30,8 @@
 - 預設虛擬 COM 的 SCIA 網路是 **GPIO28_SCIRX**、**GPIO29_SCITX**。S6 = 0 且 S8 = 0 走虛擬 COM；S6 = 1 才改到 BoosterPack（`GPIO28_BP`、`GPIO29_BP`）。另一組 GPIO35 / GPIO37 要 S3.1 = 1、S4 = 1、S8 = 1 才進虛擬 COM。
 - CAN 網路是 **GPIO32_CANTX**、**GPIO33_CANRX**，接到 J14 的收發器。只有 **S9** 決定這兩腳去 CAN 還是 BoosterPack（`GPIO32_BP`、`GPIO33_BP`）：S9 = 0 去 J14，S9 = 1（預設）去 BoosterPack。S8 不管 CAN，它管的是 SCIA。要用 CAN 時電路圖註明 **R46 要是 0 Ω**，因為 GPIO33 也接到 FSI。
 
+I2CA 走 BoosterPack 時，SDA＝GPIO35 在 **J1.10**、SCL＝GPIO37 在 **J1.9**，開關要 **S3.1 = 1、S4 = 0**（2026-12-22 硬體實測，見 [i2c-mcp45xx.md](i2c-mcp45xx.md)）。
+
 C2000Ware 預設 SCI 腳位與電路圖一致：`device.h` 的 `DEVICE_GPIO_CFG_SCIRXDA` 是 `GPIO_28_SCIA_RX`，`DEVICE_GPIO_CFG_SCITXDA` 是 `GPIO_29_SCIA_TX`。
 
 ## 電路圖上還能對上的 BoosterPack 網路

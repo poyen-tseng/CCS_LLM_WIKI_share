@@ -32,6 +32,7 @@
 | [keysight-scope.md](keysight-scope.md) | 要用 LAN 控制 Keysight DSO-X 4034A：SCPI 差異、Demo 自我測試、游標、等觸發時不能讀資料 |
 | [tek-scope.md](tek-scope.md) | 要用 USB 控制 Tektronix TDS2014B：WinUSB 驅動、SCPI 差異、可用量測、脈寬觸發、速度；`jev-scope`（`SCOPE_MODEL=tek`）的換算規則、實機驗證與 Timer 流程加速 |
 | [mso2000-scope.md](mso2000-scope.md) | 要用 USB 控制 Tektronix MSO2014：USB 卡住的原因與避免、SCPI 差異、量測項目、改設定後的觸發判斷、USB 截圖要寫全字 `HARDC START` |
+| [i2c-mcp45xx.md](i2c-mcp45xx.md) | 要用 F280049C 的 I2CA、讀寫 MCP4551／MCP4561，或遇到 I²C NACK、分壓點電壓不對 |
 | [boundaries.md](boundaries.md) | 想拆 CCS 執行檔或 DLL 之前 |
 | [cloud-read-log.md](cloud-read-log.md) | 要讀雲端課程資料夾之前 |
 
