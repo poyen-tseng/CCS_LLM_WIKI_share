@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="figtitle desc" font-family="Arial, Microsoft JhengHei, sans-serif" font-weight="bold" font-size="18" fill="#16334b">
+<title id="figtitle">LAUNCHXL-F280049C 與 PL2303GC 傳輸線接線圖</title><desc id="desc">J1.4 GPIO40 SCIB_TX 接綠線 RXD，並接 CH1。J1.3 GPIO13 SCIB_RX 接白線 TXD，並接 CH2。J3.22 GND 接黑線與兩支地夾。紅線 +5 V 不接。</desc>
+<defs><marker id="g" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#1c8a4b"/></marker><marker id="w" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#7b8a96"/></marker></defs>
+<rect width="1000" height="470" fill="#fff"/>
+<rect x="20" y="30" width="320" height="420" rx="18" fill="#e4f3f0" stroke="#76aba1" stroke-width="2"/>
+<text x="40" y="66" fill="#006756" font-size="20">LAUNCHXL-F280049C</text>
+<text x="40" y="92" font-size="15" fill="#486b6a">功能示意，非實體比例</text>
+<rect x="700" y="30" width="280" height="420" rx="18" fill="#edf0f6" stroke="#9aa6bd" stroke-width="2"/>
+<text x="720" y="66" font-size="20">PL2303GC 傳輸線</text>
+<text x="720" y="92" font-size="15" fill="#56657a">另一端 USB 接電腦</text>
+<g fill="#fff"><rect x="38" y="122" width="284" height="56" rx="8"/><rect x="38" y="212" width="284" height="56" rx="8"/><rect x="38" y="302" width="284" height="56" rx="8"/><rect x="718" y="122" width="244" height="56" rx="8"/><rect x="718" y="212" width="244" height="56" rx="8"/><rect x="718" y="302" width="244" height="56" rx="8"/></g>
+<text x="50" y="157">J1.4　GPIO40　SCIB_TX</text><text x="50" y="247">J1.3　GPIO13　SCIB_RX</text><text x="50" y="337">J3.22　GND</text>
+<text x="50" y="398" font-size="15" fill="#b92f41">J3.21 是 +5 V，不要碰到</text>
+<text x="50" y="424" font-size="15" fill="#486b6a">開發板由自己的 USB 供電</text>
+<text x="752" y="157" fill="#1c8a4b">綠　RXD</text><text x="752" y="247" fill="#5c6b77">白　TXD</text><text x="752" y="337">黑　GND</text>
+<path d="M322 150H730" stroke="#1c8a4b" stroke-width="4" marker-end="url(#g)"/>
+<path d="M738 240H332" stroke="#7b8a96" stroke-width="4" marker-end="url(#w)"/>
+<path d="M322 330H738" stroke="#26323c" stroke-width="4"/>
+<circle cx="440" cy="150" r="7" fill="#e08a00"/><circle cx="440" cy="240" r="7" fill="#00a0a8"/><circle cx="440" cy="330" r="7" fill="#26323c"/>
+<text x="428" y="132" fill="#b06c00">CH1　開發板送出</text><text x="428" y="222" fill="#007f86">CH2　開發板接收</text><text x="428" y="312">兩支探棒的地夾</text>
+<g fill="#b92f41"><text x="752" y="405">紅　+5 V</text><path d="M738 399H660" stroke="#b92f41" stroke-width="4"/><path d="M648 388L670 410M670 388L648 410" stroke="#b92f41" stroke-width="4"/><text x="560" y="405">不接</text></g>
+</svg>

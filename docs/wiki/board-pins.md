@@ -32,6 +32,8 @@
 
 I2CA 走 BoosterPack 時，SDA＝GPIO35 在 **J1.10**、SCL＝GPIO37 在 **J1.9**，開關要 **S3.1 = 1、S4 = 0**（2026-12-22 硬體實測，見 [i2c-mcp45xx.md](i2c-mcp45xx.md)）。
 
+SCIB 走 BoosterPack 時，RX＝GPIO13 在 **J1.3**（mux 6）、TX＝GPIO40 在 **J1.4**（mux 9）（2026-12-23 硬體實測，見 [sci-pl2303.md](sci-pl2303.md)）。
+
 C2000Ware 預設 SCI 腳位與電路圖一致：`device.h` 的 `DEVICE_GPIO_CFG_SCIRXDA` 是 `GPIO_28_SCIA_RX`，`DEVICE_GPIO_CFG_SCITXDA` 是 `GPIO_29_SCIA_TX`。
 
 ## 電路圖上還能對上的 BoosterPack 網路

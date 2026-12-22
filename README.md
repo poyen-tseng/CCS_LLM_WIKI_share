@@ -75,6 +75,10 @@ JEV 的公開專案路徑相對於 `tools/JEV_accel/` 解析，私人專案透�
 
 [I2C_MCP4551_HW](projects/I2C_MCP4551_HW/README.md) 用 F280049C 的 I2CA 讀寫數位電位器 MCP4551，包含 CCS 韌體、接線圖、解碼工具與兩次實驗的示波器數據。第一次實驗完成寫入與復原；第二次只有唯讀部分，進度見 [STATUS.md](projects/I2C_MCP4551_HW/STATUS.md)。
 
+## SCI_PL2303_HW（Report 6）
+
+[SCI_PL2303_HW](projects/SCI_PL2303_HW/README.md) 用 F280049C 的 SCIB 經 PL2303GC 傳輸線與電腦收發，9600 bps。包含 CCS 韌體、電腦端 PowerShell 小工具、接線圖、解碼工具與兩次實驗的示波器數據。
+
 ## MCP
 
 給人閱讀的 [示波器網路設定](docs/wiki/scope-network-setup.md) 說明兩台示波器與 Windows 網卡的 IP、遮罩、閘道、DNS、面板操作與連線驗證。

@@ -1,0 +1,350 @@
+{
+  "description": "Bytes and SHA-256 of every published file in this project except this manifest.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 91,
+      "sha256": "b18b3e792417b54c92fc64c12ab0e8c9044c5d3e9139240a3bf60a6791f6ce07"
+    },
+    {
+      "path": "BUILD.md",
+      "bytes": 2744,
+      "sha256": "a3c49b5545b32f8b1dd4ae0585b32820a0616d8107dbd0c534e7677f6007f6fd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4573,
+      "sha256": "9741c8fdb004aae49c4d52aa07581bdecf2034b42313adbb3c4c9390ceafaf79"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 1013,
+      "sha256": "bd38fbf3ea2d49407bbef10e77ee1ac9438965c97726ecc666a347e4d945875e"
+    },
+    {
+      "path": "diagrams/wiring.svg",
+      "bytes": 2892,
+      "sha256": "349ce246c700fae6c5fd16b820e4df3654252d1d0836db7d734fae58b93d5e04"
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 3773,
+      "sha256": "5fcd8bfcb6ac00252efabfe916a03b7fa75e5428ecf71be95c239c8bad2051c2"
+    },
+    {
+      "path": "evidence/run1/00_idle.png",
+      "bytes": 3171,
+      "sha256": "fae6f012b9845fc240b0c4b2d5f9dbd399a146c2ebfa83781e148f8b9ed40790"
+    },
+    {
+      "path": "evidence/run1/00_idle_RX_CH2.csv",
+      "bytes": 82766,
+      "sha256": "07e45e6543b70e4dbd187ace1d1a489ef7e54a7e2480d902ee32965cd66c6560"
+    },
+    {
+      "path": "evidence/run1/00_idle_TX_CH1.csv",
+      "bytes": 82766,
+      "sha256": "8cf9b088d8a4a2682d6b0fa8bfb6195f995ef3f9f3b522c37c6f55bd6cf000d5"
+    },
+    {
+      "path": "evidence/run1/01_RX_then_TX.png",
+      "bytes": 3964,
+      "sha256": "ee9618b423fef8264e0fc72e4f37aefd63e3276444a699cf3cb7e6a6457f3593"
+    },
+    {
+      "path": "evidence/run1/01_RX_then_TX_RX_CH2.csv",
+      "bytes": 82765,
+      "sha256": "b012c953dbfee73b1324913301e07176b449b40a9dbd531a7fa17179e9ee8843"
+    },
+    {
+      "path": "evidence/run1/01_RX_then_TX_TX_CH1.csv",
+      "bytes": 82768,
+      "sha256": "f58eb0909154b53017b82cf4a6a345d0b7f2679543491b5a3ff9496dea788308"
+    },
+    {
+      "path": "evidence/run1/02_TX_5bytes.png",
+      "bytes": 3930,
+      "sha256": "a01cd13c9b620d2376c88ca42596313d4e291b7d8d1395f8a7ca367a581560ef"
+    },
+    {
+      "path": "evidence/run1/02_TX_5bytes_RX_CH2.csv",
+      "bytes": 82766,
+      "sha256": "1a1f12fc084e7907e13487b1ce06b53a7abeea55e0489883275667c2f372bdb6"
+    },
+    {
+      "path": "evidence/run1/02_TX_5bytes_TX_CH1.csv",
+      "bytes": 82768,
+      "sha256": "711e498304a14048b7f0b9918127d9c6ee32d9180ae16c505706f3ece6185417"
+    },
+    {
+      "path": "evidence/run1/03_TX_first_byte_30.png",
+      "bytes": 3810,
+      "sha256": "e1fc1ba45442500ca10690e448b86a251716a5863e69d4074276962a5ae61043"
+    },
+    {
+      "path": "evidence/run1/03_TX_first_byte_30_RX_CH2.csv",
+      "bytes": 82765,
+      "sha256": "23ae8f3d563afc36b7746893a3130a61d2554eea8d50c05a2d4b3b4682b206a4"
+    },
+    {
+      "path": "evidence/run1/03_TX_first_byte_30_TX_CH1.csv",
+      "bytes": 82780,
+      "sha256": "a77d9595edea7d65d1cd413ff7269c25112d2596ba02fd32b9eb39f3dfaa2df3"
+    },
+    {
+      "path": "evidence/run1/04_TX_4th_byte_65.png",
+      "bytes": 3980,
+      "sha256": "d00de8ec43df1b1d80dfbe5f615313c293f225d3fe20285c060007933555e983"
+    },
+    {
+      "path": "evidence/run1/04_TX_4th_byte_65_RX_CH2.csv",
+      "bytes": 82515,
+      "sha256": "8889285f8a55f5ee31fef16b0bc921e44fd40b85af21b53a55e01a175848ab24"
+    },
+    {
+      "path": "evidence/run1/04_TX_4th_byte_65_TX_CH1.csv",
+      "bytes": 82527,
+      "sha256": "2125be33ff749814b77594232adbbbcac81b13f5c96b60a700f47694b4d722b4"
+    },
+    {
+      "path": "evidence/run1/05_PC_tool_A.png",
+      "bytes": 27145,
+      "sha256": "7e579da486d92f2976499960c3b74435203131946c7f20544be89973668773db"
+    },
+    {
+      "path": "evidence/run1/05_pc_log.csv",
+      "bytes": 2805,
+      "sha256": "c1fc34abc570a56043dbaed11c219086b95480d010a95a48919522b436850e03"
+    },
+    {
+      "path": "evidence/run1/06_RX_BUF.csv",
+      "bytes": 244,
+      "sha256": "d29397c25de696bfb86e207bbcf883132291da3db913d0c20c8c71e5e6fb08d6"
+    },
+    {
+      "path": "evidence/run1/06_registers.csv",
+      "bytes": 817,
+      "sha256": "689e6ad7be1dbe775468504a445dccb18c391c3f5532189f184396a53879b211"
+    },
+    {
+      "path": "evidence/run2/00_idle.png",
+      "bytes": 2861,
+      "sha256": "6e68a101551464d5edcf6c5db2937bc60764edd49953b7b28ed8abbb2e6d38c1"
+    },
+    {
+      "path": "evidence/run2/00_idle_RX_CH2.csv",
+      "bytes": 83765,
+      "sha256": "af35013d42f9c89ab45f09f489c1742f6862244b7e90e3fb4aa8b24dbf69d26a"
+    },
+    {
+      "path": "evidence/run2/00_idle_TX_CH1.csv",
+      "bytes": 83765,
+      "sha256": "ae2681eeea9a3da32605b80c15086e8df11c3a64e4e4ed8bc7cd2e180724c54c"
+    },
+    {
+      "path": "evidence/run2/01_RX_then_TX.png",
+      "bytes": 3966,
+      "sha256": "f852d15d3109f44be38a2696ef0a53999ab4b647c6bdac4b2a8a28b304c1cc9d"
+    },
+    {
+      "path": "evidence/run2/01_RX_then_TX_RX_CH2.csv",
+      "bytes": 82766,
+      "sha256": "c58445d2df0af966b6c3b5c1a2aec889c92bd4f75e7ec44ce181609ce517a094"
+    },
+    {
+      "path": "evidence/run2/01_RX_then_TX_TX_CH1.csv",
+      "bytes": 82767,
+      "sha256": "f92e0591942f30d661cc9af428c5476eb67918fe4881bb776b81840ae19c6d72"
+    },
+    {
+      "path": "evidence/run2/02_TX_5bytes.png",
+      "bytes": 3873,
+      "sha256": "94c629edd214a3e1c1bbcd95b2c804645140be1ba5374d3957fe5e8cd53a8d3b"
+    },
+    {
+      "path": "evidence/run2/02_TX_5bytes_RX_CH2.csv",
+      "bytes": 82765,
+      "sha256": "92413ee59f4c5b9e3d0b0e039e56bc8f506f85ee5a5cadc2222cdb5072376c3e"
+    },
+    {
+      "path": "evidence/run2/02_TX_5bytes_TX_CH1.csv",
+      "bytes": 82769,
+      "sha256": "07bf7478abd5a2e94ac60c24e97b5046ef25265746121cbdcc0a46b2dec6fbca"
+    },
+    {
+      "path": "evidence/run2/03_TX_first_byte_30.png",
+      "bytes": 3802,
+      "sha256": "e90a7284d8d2c490f84322e712e50e096c7426ba449596f5d2de7501f892d295"
+    },
+    {
+      "path": "evidence/run2/03_TX_first_byte_30_RX_CH2.csv",
+      "bytes": 82765,
+      "sha256": "aa353576a25aa9b6928e17e129004eeec29ae5c5075dfd7f53982db1fed558eb"
+    },
+    {
+      "path": "evidence/run2/03_TX_first_byte_30_TX_CH1.csv",
+      "bytes": 82772,
+      "sha256": "40adcbbfa09741a868db16fdb40dda600c9ebe132f2a26ba9395c2010bcb4088"
+    },
+    {
+      "path": "evidence/run2/04_TX_4th_byte_65.png",
+      "bytes": 3956,
+      "sha256": "a2922f57451e3a1bbb33548563cff433e0864518e9ee81343f9b4390cc6fd754"
+    },
+    {
+      "path": "evidence/run2/04_TX_4th_byte_65_RX_CH2.csv",
+      "bytes": 82515,
+      "sha256": "43a916dd21d39845e8969dbf852df9181452cacc758b9dd5418d994ff218163b"
+    },
+    {
+      "path": "evidence/run2/04_TX_4th_byte_65_TX_CH1.csv",
+      "bytes": 82520,
+      "sha256": "cfbf9eee85e5af301424bcf5d99afb998e205a94f0a5570c53c9d7de4da1369e"
+    },
+    {
+      "path": "evidence/run2/05_PC_tool_A.png",
+      "bytes": 27120,
+      "sha256": "37eee129d870638ae18b6ad3baf5677d24a3edeab25f27e60224cdaa613d536d"
+    },
+    {
+      "path": "evidence/run2/05_PC_tool_B.png",
+      "bytes": 27337,
+      "sha256": "c42021b93fa005d0502c682688cfd8289e9431eaa3967063710c927ae87aef07"
+    },
+    {
+      "path": "evidence/run2/05_pc_log.csv",
+      "bytes": 2590,
+      "sha256": "2081b593b85457b43cf5166f5573b8cd25d408dff2548892dd48e1d72e0bd063"
+    },
+    {
+      "path": "evidence/run2/06_RX_BUF.csv",
+      "bytes": 244,
+      "sha256": "d29397c25de696bfb86e207bbcf883132291da3db913d0c20c8c71e5e6fb08d6"
+    },
+    {
+      "path": "evidence/run2/06_registers.csv",
+      "bytes": 822,
+      "sha256": "1680af6d526c1121d803316c47a732ef8fd49d6bb3f1756e3562a0ad447833a0"
+    },
+    {
+      "path": "firmware/SCI_EX1/.ccsproject",
+      "bytes": 140,
+      "sha256": "cf4bf457d69116b99e7bcf47c259c315fd7e41920c0607dc84361e739b57b44c"
+    },
+    {
+      "path": "firmware/SCI_EX1/.cproject",
+      "bytes": 24099,
+      "sha256": "3c7e317ad40308036e8330889430f3258a307df11825655362e35f3c3ad928f1"
+    },
+    {
+      "path": "firmware/SCI_EX1/.project",
+      "bytes": 837,
+      "sha256": "36259bfa64a8b9d39149b0500b28ab3472765858b755d010096ef9b43e561f15"
+    },
+    {
+      "path": "firmware/SCI_EX1/280049C_RAM_lnk.cmd",
+      "bytes": 2044,
+      "sha256": "f71ccc290c5153921a101a052d657f80cd487eef725856ece27d0d3e7a93ed1d"
+    },
+    {
+      "path": "firmware/SCI_EX1/Init.c",
+      "bytes": 2152,
+      "sha256": "c3dbf3062d578b3062d3fe7bfef1bc485040c23af563953b371efb24a39d6bd2"
+    },
+    {
+      "path": "firmware/SCI_EX1/Init.h",
+      "bytes": 179,
+      "sha256": "4d906db45e863cfa5e75d90c07fcf1da0e6c1f9eafb59f0dd233050346517a67"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_adc.c",
+      "bytes": 3796,
+      "sha256": "db93301a068f4ca035c9652c9f0cb878855ad9fe946947463ba852feaefd4867"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_codestartbranch.asm",
+      "bytes": 4723,
+      "sha256": "e4dbc97f33957b2f8f67ee0eb068efabe8360a4914d41c34824fe6ab8902d775"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_cputimers.c",
+      "bytes": 5462,
+      "sha256": "435f628654990eddd8fbf7f1433fa48a2e103e8d91b75b7ce4b03ceb018b092e"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_defaultisr.c",
+      "bytes": 54738,
+      "sha256": "3ca5b40d1e44938aae24404b0878ceae9c9f8e9a8425185c9095ccb78823ea42"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_globalvariabledefs.c",
+      "bytes": 25001,
+      "sha256": "80e96b87daf74eae91984c80ef4b25efeb9c00732c92ac0d49b58fcc4ee9754f"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_gpio.c",
+      "bytes": 13569,
+      "sha256": "d0e7d914353814b5a1d7e9370bf7130d271b91acd53ffb180ef5a5d46c2b9518"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_headers_nonbios.cmd",
+      "bytes": 13278,
+      "sha256": "3cd64b7b732b6b3f20cd44f96fc2116b6858bff36b38a2deb232baba60dddea8"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_piectrl.c",
+      "bytes": 3830,
+      "sha256": "49f6fbfee347ea3b409dedcba2aaee6df4a124f8a630c93419a071cc96748d17"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_pievect.c",
+      "bytes": 16540,
+      "sha256": "c06496587498bfe4e8be3ad7a5046cd602624974ab6ef78c01207081aa053ae6"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_sysctrl.c",
+      "bytes": 24061,
+      "sha256": "f7ea89d28d32114d585db3ac8764fb6459652bbea35887ff6651a03438b70a99"
+    },
+    {
+      "path": "firmware/SCI_EX1/f28004x_usdelay.asm",
+      "bytes": 4108,
+      "sha256": "d6356a9a5162849cdd8bb6c87acd6e90eb76936f3cff6d3c2f76eba0b4c653a0"
+    },
+    {
+      "path": "firmware/SCI_EX1/main.c",
+      "bytes": 1559,
+      "sha256": "ccc79c748912750c3cac82092eed64e562e44d19588fe84b42e94bfed02b87de"
+    },
+    {
+      "path": "firmware/SCI_EX1/targetConfigs/TMS320F280049C.ccxml",
+      "bytes": 5232,
+      "sha256": "7c4aea4e738483cb54c89a5f0cd236a6d1af5ab24ed5d36eec116e2a59e45bef"
+    },
+    {
+      "path": "tools/pc_tool/SCI_Tool.cmd",
+      "bytes": 78,
+      "sha256": "5a1e6ef5da3d8cc5a7d35dbcdc08252a7065758936ec4c6bce5654625ba01769"
+    },
+    {
+      "path": "tools/pc_tool/SciCore.ps1",
+      "bytes": 4180,
+      "sha256": "a85cd904244248fada7eb079dc3e5ca029b0ac95c3a41d59ec737146eba7da51"
+    },
+    {
+      "path": "tools/pc_tool/SciTool.ps1",
+      "bytes": 7034,
+      "sha256": "52b0561bc65661bbd1b4420ca826cc66aef9ad072d68d274617cd8b8ac26513c"
+    },
+    {
+      "path": "tools/pc_tool/test_core.ps1",
+      "bytes": 2786,
+      "sha256": "bfb86028a770e1fea4ee0b19f0a1d0afe04d7709b5ce1f01987262b6645672ba"
+    },
+    {
+      "path": "tools/sci_decode.py",
+      "bytes": 2043,
+      "sha256": "e3977121365647954523765d04f3e71848278ad4120097e7e89ba6b9bf0ffc2e"
+    }
+  ]
+}

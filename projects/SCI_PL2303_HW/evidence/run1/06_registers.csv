@@ -1,0 +1,13 @@
+﻿item,expected,measured,note
+LOSPCP.LSPCLKDIV,0,0,LSPCLK = SYSCLK
+SCIHBAUD,0x0005,0x0005,
+SCILBAUD,0x0015,0x0015,BRR = 0x515 = 1301
+SCICCR,0x0007,0x0007,8N1
+SCICTL1,0x0023,0x0023,TX/RX on and reset released
+SCICTL2.TXINTENA / RXBKINTENA,0 / 0,0 / 0,whole register reads 0x00C0 = TXRDY and TXEMPTY status flags
+SCIFFTX (written 0xE040),"SCIRST=1, SCIFFENA=1, TXFIFORESET=1, TXFFIENA=0","1, 1, 1, 0 (reads 0xE080)",bit 7 TXFFINT is a status flag; bit 6 is a write-1-to-clear bit that reads 0
+SCIFFRX (written 0x2050),"RXFIFORESET=1, RXFFIENA=0, RXFFIL=16","1, 0, 16 (reads 0x2010)",bit 6 is a write-1-to-clear bit that reads 0
+SCIFFCT,0x0000,0x0000,
+GPIO13 mux,6 (GMUX 1 / MUX 2),GMUX 1 / MUX 2,SCIB_RX
+GPIO40 mux,9 (GMUX 2 / MUX 1),GMUX 2 / MUX 1,SCIB_TX
+GPIO13 / GPIO40 direction,0 / 1,0 / 1,reference
